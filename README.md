@@ -12,7 +12,7 @@ C'est un projet personnel. J'avais accumulé beaucoup de scripts d'optimisation,
 
 ## État du projet
 
-En construction. Le logiciel est utilisable, mais il n'est pas fini et ce n'est pas le but : je continue d'ajouter des tweaks, de renommer des entrées et d'améliorer l'interface au fur et à mesure. Il va donc continuer d'évoluer.
+En construction. Les 11 scripts de nettoyage sont maintenant dans le dépôt, aux côtés des 79 tweaks du registre. Le logiciel est utilisable, mais il n'est pas fini et ce n'est pas le but : je continue d'ajouter des tweaks, de renommer des entrées et d'améliorer l'interface au fur et à mesure. Il va donc continuer d'évoluer.
 
 ## Ce qu'il fait
 
